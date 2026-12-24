@@ -1,6 +1,6 @@
 {
-  "true_dist_1": 83.57898797695492,
+  "true_dist_1": 175.5732136228531,
   "state_1": "draining",
-  "true_dist_2": 125.05083730901177,
-  "state_2": "filling"
+  "true_dist_2": 82.76930259082471,
+  "state_2": "draining"
 }
